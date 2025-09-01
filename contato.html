@@ -1,0 +1,54 @@
+<!doctype html>
+<!--
+  Página: Contato
+  Requisito: fazer a parte visual do formulário (Nome, Email, Mensagem). Sem backend.
+-->
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contato — José Ivandro</title>
+  <meta name="description" content="Formulário de contato visual de José Ivandro">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabeçalho comum com navegação; manter igual em todas as páginas -->
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Ir para a página Sobre mim">
+      <span class="dot" aria-hidden="true"></span>
+      <span>José Ivandro • Portfólio</span>
+    </a>
+    <nav class="menu" aria-label="Navegação principal">
+      <a class="" href="index.html">Sobre mim</a>
+      <a class="" href="formacao.html">Formação</a>
+      <a class="" href="portfolio.html">Portfólio</a>
+      <a class="active" href="contato.html">Contato</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container grid">
+    <section class="card">
+      <h1>Contato</h1>
+      <p class="lead">Preencha o formulário abaixo (apenas visual). Os campos vêm preenchidos com meus dados para referência.</p>
+      <!-- Formulário somente visual -->
+      <form class="form" onsubmit="return false;" aria-label="Formulário de contato (visual)">
+        <label class="label" for="nome">Nome</label>
+        <input class="input" id="nome" name="nome" type="text" value="José Ivandro Luiz Vicente Alves" placeholder="Seu nome completo">
+
+        <label class="label" for="email">Email</label>
+        <input class="input" id="email" name="email" type="email" value="joseivandro32@gmail.com" placeholder="seuemail@exemplo.com">
+
+        <label class="label" for="mensagem">Mensagem</label>
+        <textarea class="textarea" id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+
+        <button class="btn primary" type="submit" aria-disabled="true">Enviar (desabilitado)</button>
+      </form>
+    </section>
+  </main>
+  <footer class="footer">
+  © 2025 • José Ivandro — Site acadêmico desenvolvido para a disciplina “Fundamentos da Programação Web”.
+</footer>
+</body>
+</html>
